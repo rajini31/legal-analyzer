@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analysis Result</title>
+</head>
+<body>
+
+<h2>Analysis Completed</h2>
+
+<h3>Important Deviations:</h3>
+
+<ul>
+    {% for dev in deviations %}
+        <li>{{ dev }}</li>
+    {% endfor %}
+</ul>
+
+<br>
+
+<a href="/download/{{ output_filename }}">
+    Download Highlighted PDF
+</a>
+
+<br><br>
+
+<a href="/">Go Back</a>
+
+</body>
+</html>

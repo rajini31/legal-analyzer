@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Legal Document Analyzer</title>
+</head>
+<body>
+
+<h2>Upload Legal Document</h2>
+
+<form action="/upload" method="POST" enctype="multipart/form-data">
+
+    <label>Select Document Type:</label>
+    <select name="docType">
+        <option value="loan_agreement">Loan Agreement</option>
+        <option value="investment_contract">Investment Contract</option>
+        <option value="employee_termination">Employee Termination</option>
+        <option value="resume">Resume</option>
+    </select>
+
+    <br><br>
+
+    <input type="file" name="docFile" required>
+
+    <br><br>
+
+    <button type="submit">Upload & Analyze</button>
+
+</form>
+
+</body>
+</html>
